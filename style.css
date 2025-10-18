@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  padding: 0; /* yahaan auto nahi hoga */
+  background-color: black;
+}
+
+/* ✅ Mobile screens ke liye (max width 680px tak) */
+@media (max-width: 680px) {
+  body {
+    background-color: lightblue;
+  }
+}
